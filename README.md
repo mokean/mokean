@@ -9,6 +9,8 @@ I build practical automations and spreadsheet systems for small teams and solo b
 ## Free and open source
 
 - **[claude-code-skills-starter](https://github.com/mokean/claude-code-skills-starter)**: free MIT starter pack with 3 Claude Code and Cursor skills, a Next.js + TypeScript `CLAUDE.md` rule template, and an import-ready n8n lead capture blueprint that keeps secrets in `$env.*` variables.
+- **[Agent Rules Studio](https://mokean.github.io/agent-rules-studio/)**: Free in-browser auditor, de-drift analyzer & converter for AGENTS.md, CLAUDE.md, Cursor, Copilot, Gemini, Cline & Windsurf rules. ([Repo](https://github.com/mokean/agent-rules-studio) · [Pro ($29 one-time)](https://ledgerstudiocompany.gumroad.com/l/agent-rules-studio-pro))
+
 
 ## Templates and toolkits
 
