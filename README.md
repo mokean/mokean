@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Kefah from Ledger Studio Co.
 
-<!--
-**mokean/mokean** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical automations and spreadsheet systems for small teams and solo businesses:
 
-Here are some ideas to get you started:
+- **Workflow automation** with n8n, Zapier and Make (forms, CRM, Slack, email)
+- **AI coding setup** with Claude Code and Cursor rules and reusable skills
+- **Excel and Google Sheets dashboards** and KPI trackers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Free and open source
+
+- **[claude-code-skills-starter](https://github.com/mokean/claude-code-skills-starter)**: free MIT starter pack with 3 Claude Code and Cursor skills, a Next.js + TypeScript `CLAUDE.md` rule template, and an import-ready n8n lead capture blueprint that keeps secrets in `$env.*` variables.
+
+## Templates and toolkits
+
+- **[LedgerStudioCompany on Gumroad](https://ledgerstudiocompany.gumroad.com/)**: AI workflow kits, tax and bookkeeping spreadsheets, and business templates.
+  - [Claude Code & AI Automation Starter Kit](https://ledgerstudiocompany.gumroad.com/l/pplcxo)
+  - [Solopreneur AI Workflow & Prompt OS](https://ledgerstudiocompany.gumroad.com/l/kahawk)
+  - [2027 Life & Money Notion + Sheets OS](https://ledgerstudiocompany.gumroad.com/l/jcipg)
+  - [FREE 25 High-ROI AI Prompts for Solopreneurs](https://ledgerstudiocompany.gumroad.com/l/mbril)
+- **[LedgerStudioCompany on Etsy](https://www.etsy.com/shop/LedgerStudioCompany)**: budget, bookkeeping, planner and small business spreadsheet templates.
+
+## Hire Ledger Studio Co. on Fiverr
+
+- [n8n, Zapier or Make automation workflows](https://www.fiverr.com/ledgerstudioco/build-n8n-zapier-or-make-automation-workflows-for-your-business)
+- [Claude Code or Cursor rules, skills and AI coding workflows](https://www.fiverr.com/ledgerstudioco/set-up-claude-code-or-cursor-rules-skills-and-ai-coding-workflows)
+- [Automated Excel or Google Sheets dashboard and KPI tracker](https://www.fiverr.com/ledgerstudioco/create-an-automated-excel-or-google-sheets-dashboard-and-kpi-tracker)
